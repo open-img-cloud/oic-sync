@@ -65,7 +65,7 @@ cat >"$ROOT/DEBIAN/control" <<EOF
 Package: oic-sync
 Version: $PKGVER
 Architecture: $ARCH
-Maintainer: Open Image Cloud <security@openimages.cloud>
+Maintainer: Open Images Cloud <security@openimages.cloud>
 Installed-Size: $SIZE
 Depends: python3 (>= $PYMM), python3 (<< $PYNEXT), ca-certificates
 Section: admin

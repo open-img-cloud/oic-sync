@@ -10,7 +10,7 @@ readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
-authors = [{ name = "Open Image Cloud" }]
+authors = [{ name = "Open Images Cloud" }]
 keywords = [
   "openstack", "glance", "proxmox", "pve", "cloud-images", "cosign", "sigstore", "qcow2",
 ]
