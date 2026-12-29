@@ -57,7 +57,7 @@ jobs:
           - { kind: rpm, image: 'rockylinux/rockylinux:9', install: 'dnf -y -q install ./out/*.rpm' }
           - { kind: rpm, image: 'rockylinux/rockylinux:10', install: 'dnf -y -q install ./out/*.rpm' }
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
       - name: Build
         env:
           V: ${{ needs.version.outputs.version }}
@@ -78,7 +78,7 @@ jobs:
             test -f /etc/default/oic-sync || test -f /etc/sysconfig/oic-sync
             ls /lib/systemd/system/oic-sync-proxmox.timer /usr/lib/systemd/system/oic-sync-proxmox.timer 2>/dev/null | grep -q timer
           "
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4  # v5.0.0
         with:
           name: pkg-${{ matrix.kind }}-${{ strategy.job-index }}
           path: out/*
@@ -90,7 +90,7 @@ jobs:
       contents: write   # GitHub release
       id-token: write   # cosign keyless
     steps:
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0  # v5.0.0
         with:
           pattern: pkg-*
           path: out
